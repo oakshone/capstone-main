@@ -1,0 +1,14 @@
+header, nav, main {
+    max-width: 960px;
+    margin: auto;
+}
+#primaryNav {
+    display: flex;
+    margin-left: auto;
+    justify-content: flex-end;
+}
+
+footer div {
+  display: flex;
+  grid-template-columns: auto auto;
+}

@@ -1,0 +1,24 @@
+/* NAVIGATION STUFF GOES HERE  */
+header {
+    padding: 2rem $gutter;
+    h1 {font-size: 2rem;}
+}
+#hamburgerBtn {display: none;}
+#primaryNav {display: flex;}
+nav {
+    ul li a {
+        border: none;
+        font-size: .85rem;
+        font-weight: $normalWeight;
+        padding: .5rem 1.2rem;
+        transition: background 0.5s linear;
+    }
+    ul li a:hover {
+        background-color: grey;
+        color: whitesmoke;
+    }
+}
+footer div {
+  display: flex;
+  grid-template-columns: auto auto;
+}
