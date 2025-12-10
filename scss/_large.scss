@@ -12,3 +12,22 @@ footer div {
   display: flex;
   grid-template-columns: auto auto;
 }
+.hero {
+  position: relative;
+  div {
+    position: absolute;
+    top: 230px;
+    color: white;
+    left: 50px;
+    right: 50px;
+    h3{
+      text-align: left;
+      text-shadow: 0 0 2px #000;
+    }
+    p{
+      text-align: left;
+      text-shadow: 0 0 2px #000;
+      color: rgb(0, 0, 0);
+    }
+  }
+}

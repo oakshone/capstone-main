@@ -22,3 +22,31 @@ footer div {
   display: flex;
   grid-template-columns: auto auto;
 }
+.hero {
+  position: relative;
+  div {
+    position: absolute;
+    top: 0px;
+    color: white;
+    left: 0px;
+    right:0px;
+    background: linear-gradient(90deg,rgba(8, 8, 8, 0.13) 0%, rgba(244, 244, 244, 0.3) 50%, rgba(232, 232, 232, 0.31) 100%);
+    padding: 5px;
+    border-radius: .5rem;
+    h3{
+      text-align: left;
+      text-shadow: 0 0 2px #000;
+    }
+    p{
+      text-align: left;
+      text-shadow: 0 0 2px #000;
+      color: rgb(0, 0, 0);
+    }
+  }
+
+video {
+  border-radius: .5rem;
+  width: 100%;
+  height: auto;
+}
+}

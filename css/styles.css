@@ -417,9 +417,11 @@ nav ul.open {
   border-radius: 0.5rem;
 }
 .hero div h3 {
+  text-align: right;
   text-shadow: 0 0 2px #000;
 }
 .hero div p {
+  text-align: right;
   text-shadow: 0 0 2px #000;
   color: rgb(0, 0, 0);
 }
@@ -561,6 +563,33 @@ footer a a:hover {
     display: flex;
     grid-template-columns: auto auto;
   }
+  .hero {
+    position: relative;
+  }
+  .hero div {
+    position: absolute;
+    top: 0px;
+    color: white;
+    left: 0px;
+    right: 0px;
+    background: linear-gradient(90deg, rgba(8, 8, 8, 0.13) 0%, rgba(244, 244, 244, 0.3) 50%, rgba(232, 232, 232, 0.31) 100%);
+    padding: 5px;
+    border-radius: 0.5rem;
+  }
+  .hero div h3 {
+    text-align: left;
+    text-shadow: 0 0 2px #000;
+  }
+  .hero div p {
+    text-align: left;
+    text-shadow: 0 0 2px #000;
+    color: rgb(0, 0, 0);
+  }
+  .hero video {
+    border-radius: 0.5rem;
+    width: 100%;
+    height: auto;
+  }
 }
 @media only screen and (min-width: 64rem) {
   header, nav, main {
@@ -575,5 +604,24 @@ footer a a:hover {
   footer div {
     display: flex;
     grid-template-columns: auto auto;
+  }
+  .hero {
+    position: relative;
+  }
+  .hero div {
+    position: absolute;
+    top: 230px;
+    color: white;
+    left: 50px;
+    right: 50px;
+  }
+  .hero div h3 {
+    text-align: left;
+    text-shadow: 0 0 2px #000;
+  }
+  .hero div p {
+    text-align: left;
+    text-shadow: 0 0 2px #000;
+    color: rgb(0, 0, 0);
   }
 }
